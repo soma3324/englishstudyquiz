@@ -1,0 +1,36 @@
+body {
+    background-color: #FFFFFF;
+    color: #000000;
+    width: 500px;
+    margin: auto;
+    font-size: 18px;
+}
+
+#title {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+button {
+    padding: 5px 20px;
+    background-color: #07c71a;
+    border-style: none;
+    color: #000000;
+    margin-top: 10px;
+}
+
+input {
+    height: 25px;
+    width: 200px;
+}
+
+/* 回答欄を隠す */
+#answer-area {
+    display: none;
+}
+
+#result-area button {
+    margin-right: 20px;
+    margin-left: 10px; 
+}
